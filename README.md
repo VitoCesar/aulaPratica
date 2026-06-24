@@ -1,5 +1,7 @@
 # To-Do App — React + Vite
 
+Os README tem sua propria padronização, essa aqui foi feita utilizando chat para demonstração
+
 A simple to-do list built with React and Vite, created for a software development class.
 
 ## Getting started
