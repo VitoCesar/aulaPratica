@@ -46,3 +46,4 @@ todo-app/
 # aulaPratica
 # aulaPratica3
 # aulaPratica
+# aulaPratica
